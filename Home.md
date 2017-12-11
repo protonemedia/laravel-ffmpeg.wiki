@@ -1,1 +1,2 @@
-Welcome to the laravel-ffmpeg wiki!
+How to use this package:
+https://pascalbaljetmedia.com/en/blog/how-to-use-ffmpeg-in-your-laravel-projects
