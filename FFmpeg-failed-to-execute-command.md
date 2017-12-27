@@ -3,6 +3,7 @@ FFmpeg can be build with an enormous amount of [different options and dependenci
 See also:
 * https://github.com/pascalbaljetmedia/laravel-ffmpeg/issues/13
 * https://github.com/pascalbaljetmedia/laravel-ffmpeg/issues/38
+* https://github.com/pascalbaljetmedia/laravel-ffmpeg/issues/61
 * https://github.com/PHP-FFMpeg/PHP-FFMpeg/issues/137
 * https://github.com/PHP-FFMpeg/PHP-FFMpeg/issues/153
 * https://github.com/PHP-FFMpeg/PHP-FFMpeg/issues/156
